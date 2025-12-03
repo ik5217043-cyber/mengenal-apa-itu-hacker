@@ -1,0 +1,218 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Cyber</title>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+  <style>
+    body {
+      background-color: #0a0a0a;
+      color: #fff;
+      font-family: 'Courier New', monospace;
+      margin: 0;
+      padding: 20px;
+    }
+
+    .container {
+      max-width: 1000px;
+      margin: auto;
+    }
+
+    header {
+      text-align: center;
+      margin-bottom: 40px;
+    }
+
+    h1 {
+      font-size: 48px;
+      margin: 0;
+      color: #00ff00;
+      text-shadow: 0 0 10px #00ff00, 0 0 20px #00ff00;
+      letter-spacing: 4px;
+    }
+
+    .neon-box {
+      background: rgba(0, 0, 0, 0.7);
+      border: 2px solid;
+      padding: 20px;
+      margin-bottom: 30px;
+      border-radius: 8px;
+      animation: glow 1.5s infinite alternate;
+    }
+
+    .neon-purple { border-color: #bf00ff; box-shadow: 0 0 15px #bf00ff; }
+    .neon-cyan { border-color: #00ffff; box-shadow: 0 0 15px #00ffff; }
+    .neon-pink { border-color: #ff00ff; box-shadow: 0 0 15px #ff00ff; }
+    .neon-green { border-color: #00ff00; box-shadow: 0 0 15px #00ff00; }
+
+    @keyframes glow {
+      from { box-shadow: 0 0 5px currentColor; }
+      to { box-shadow: 0 0 20px currentColor, 0 0 30px currentColor; }
+    }
+
+    .hacker-img {
+      width: 100%;
+      max-width: 300px;
+      border: 2px solid #00ff00;
+      box-shadow: 0 0 15px #00ff00;
+      border-radius: 8px;
+      margin: 10px auto;
+      display: block;
+    }
+
+    .gallery {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 15px;
+      margin: 30px 0;
+    }
+
+    .comment-section {
+      margin-top: 40px;
+    }
+
+    textarea {
+      width: 100%;
+      height: 120px;
+      background: #111;
+      color: #0f0;
+      border: 2px solid #00ff00;
+      border-radius: 5px;
+      padding: 10px;
+      font-family: 'Courier New', monospace;
+      resize: vertical;
+    }
+
+    button {
+      margin-top: 10px;
+      padding: 10px 20px;
+      background: #00ff00;
+      color: #000;
+      border: none;
+      font-weight: bold;
+      cursor: pointer;
+      border-radius: 5px;
+      transition: background 0.3s;
+    }
+
+    button:hover {
+      background: #00cc00;
+    }
+
+    /* === SOSIAL MEDIA ICON === */
+    .socials {
+      text-align: center;
+      margin-top: 40px;
+    }
+
+    .social-icon {
+      display: inline-block;
+      width: 60px;
+      height: 60px;
+      line-height: 60px;
+      font-size: 32px;
+      border-radius: 50%;
+      margin: 0 12px;
+      text-decoration: none;
+      transition: all 0.3s ease;
+      position: relative;
+      background: #000;
+    }
+
+    .social-icon i {
+      position: relative;
+      z-index: 2;
+    }
+
+    .tiktok {
+      color: #69c9d0;
+      box-shadow: 0 0 10px #69c9d0;
+    }
+    .tiktok:hover {
+      background: #69c9d0;
+      color: #000;
+      box-shadow: 0 0 25px #69c9d0;
+    }
+
+    .instagram {
+      color: #e1306c;
+      box-shadow: 0 0 10px #e1306c;
+    }
+    .instagram:hover {
+      background: #e1306c;
+      color: #fff;
+      box-shadow: 0 0 25px #e1306c;
+    }
+
+    .youtube {
+      color: #ff0000;
+      box-shadow: 0 0 10px #ff0000;
+    }
+    .youtube:hover {
+      background: #ff0000;
+      color: #fff;
+      box-shadow: 0 0 25px #ff0000;
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <h1>MENGENAL APA ITU HACKER</h1>
+    </header>
+
+    <div class="neon-box neon-green">
+      <h2>Apa Itu Hacker?</h2>
+      <p>
+        Hacker adalah individu yang memiliki kemampuan tinggi dalam memahami dan memanipulasi sistem komputer, jaringan, atau perangkat lunak. 
+        Meski sering dikaitkan dengan kejahatan siber, banyak hacker justru bekerja untuk melindungi sistem dari ancaman.
+      </p>
+    </div>
+
+    <div class="neon-box neon-cyan">
+      <h2>Etika dalam Dunia Hacker</h2>
+      <p>
+        Tidak semua hacker adalah penjahat. Hacker "white hat" menggunakan keahlian mereka untuk membantu organisasi mengamankan data, 
+        sedangkan "black hat" justru mengeksploitasi celah untuk keuntungan pribadi. Etika menjadi garis pemisah utama.
+      </p>
+    </div>
+
+    <div class="neon-box neon-pink">
+      <h2>Hacker Indonesia yang Mendunia</h2>
+      <p>
+        Indonesia juga memiliki talenta hacker yang diakui global, seperti Jim Geovedi dan Onno W. Purbo. Mereka dikenal karena kontribusi 
+        di bidang keamanan siber dan edukasi teknologi.
+      </p>
+    </div>
+
+    <div class="gallery">
+      <img src="https://thumbs.dreamstime.com/z/portrait-anonymous-hacker-hoodie-concept-hacking-cybersecurity-cybercrime-cyberattack-etc-portrait-anonymous-hacker-271389550.jpg" alt="Hacker 1" class="hacker-img">
+      <img src="https://crypto.news/app/uploads/2023/09/crypto-news-hacker-writing-a-code-on-his-laptop-blurry-background-dark-neon-color-cyberpunk.jpg" alt="Hacker 2" class="hacker-img">
+      <img src="https://i.pinimg.com/736x/00/a0/be/00a0be57dd7c0154649ad0a27e191834.jpg" alt="Hacker 3" class="hacker-img">
+      <img src="https://www.nesabamedia.com/wp-content/uploads/2019/09/9-Hacker-Dari-Indonesia-yang-Memiliki-Reputasi-Level-Dewa-d.jpg" alt="Hacker 4" class="hacker-img">
+    </div>
+
+    <div class="neon-box neon-purple comment-section">
+      <h2>Tinggalkan Jejak Digitalmu!</h2>
+      <p>Komentar, pertanyaan, atau kode rahasia? Tulis di bawah:</p>
+      <textarea placeholder="Masukkan komentarmu di sini..."></textarea><br>
+      <button>ENKRIPSI & KIRIM</button>
+    </div>
+
+    <!-- 🔗 LINK SOSIAL MEDIA SESUAI PERMINTAAN -->
+    <div class="socials">
+      <a href="https://www.tiktok.com/@aritiktok32" target="_blank" rel="noopener" class="social-icon tiktok">
+        <i class="fab fa-tiktok"></i>
+      </a>
+      <a href="https://www.instagram.com/IDNetwortkers" target="_blank" rel="noopener" class="social-icon instagram">
+        <i class="fab fa-instagram"></i>
+      </a>
+      <a href="https://www.youtube.com/@id.networkers" target="_blank" rel="noopener" class="social-icon youtube">
+        <i class="fab fa-youtube"></i>
+      </a>
+    </div>
+  </div>
+</body>
+</html>
